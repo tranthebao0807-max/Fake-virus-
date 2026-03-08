@@ -1,0 +1,3 @@
+@echo off
+echo May tinh se tat sau 30 giay...
+shutdown /s /t 30
